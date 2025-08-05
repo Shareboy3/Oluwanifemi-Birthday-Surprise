@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="celebration">
+  <video autoplay muted loop id="bgVideo">
+    <source src="assets/video.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="overlay">
+    <h1 id="birthdayText"></h1>
+    <div class="photo-circle">
+      <img src="assets/img1.jpg" alt="Photo 1" />
+      <img src="assets/img2.jpg" alt="Photo 2" />
+      <img src="assets/img3.jpg" alt="Photo 3" />
+    </div>
+  </div>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const name = urlParams.get('name') || 'Dear';
+    document.getElementById("birthdayText").textContent = `Happy Birthday, ${name}! 🎂🎉`;
+  </script>
+</body>
+</html>

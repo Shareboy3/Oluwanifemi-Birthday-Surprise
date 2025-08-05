@@ -1,0 +1,105 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100%;
+  width: 100%;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #ffe6f0;
+}
+
+.card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.card input {
+  padding: 10px;
+  width: 80%;
+  font-size: 1rem;
+  border: 2px solid pink;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.card button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.celebration {
+  position: relative;
+  overflow: hidden;
+}
+
+#bgVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: white;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+  padding-top: 10%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  animation: popIn 1s ease-in-out;
+}
+
+.photo-circle {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  animation: floatImages 3s ease-in-out infinite alternate;
+}
+
+.photo-circle img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+  transition: transform 0.3s;
+}
+
+.photo-circle img:hover {
+  transform: scale(1.1);
+}
+
+@keyframes popIn {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes floatImages {
+  from { transform: translateY(0); }
+  to { transform: translateY(-20px); }
+}
